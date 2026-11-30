@@ -7,7 +7,7 @@
 
 💼 Connect with me @ [LinkedIn](https://www.linkedin.com/in/adrianhammer/) 
 
-🏠 ```ssh ssh.adrianhammer.dev```
+🏠 ```adrianhammer.dev``` or ```ssh ssh.adrianhammer.dev``` if you want to go the ssh route
 
 ## GitHub Stats
 <div align="center">
